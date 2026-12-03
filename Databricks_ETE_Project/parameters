@@ -1,0 +1,14 @@
+datasets = [
+    {
+        "file_name" : "orders"
+    },
+    {
+        "file_name" : "customers"
+    },
+    {
+        "file_name" : "products"
+    }
+]
+
+dbutils.job.taskValues.set("output_datasets",datasets)
+              
